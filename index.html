@@ -107,15 +107,17 @@ footer{border-top:1px solid var(--line);padding:22px 0 35px;color:var(--muted);f
 // Replace these sample records with verified MM2 weapon data.
 // image may be a local path (e.g. "images/weapon-name.png") or a direct image URL.
 const weapons = [
- {id:1,name:"Golden",category:"gun",rarity:"Vintage",value:4,price:"600",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Golden.webp",description:"Example entry. Replace with the correct weapon details and value."},
- {id:2,name:"Sample Gun",category:"Gun",rarity:"Godly",value:85,price:"",change:"down",changed:"2026-12-11",image:"",description:"Example entry. Replace with the correct weapon details and value."},
- {id:3,name:"Sample Ancient",category:"Knife",rarity:"Ancient",value:240,price:"",change:"up",changed:"2026-12-13",image:"",description:"Example entry. Replace with the correct weapon details and value."},
- {id:4,name:"Sample Vintage",category:"Gun",rarity:"Vintage",value:35,price:"",change:"same",changed:"2026-12-09",image:"",description:"Example entry. Replace with the correct weapon details and value."},
- {id:5,name:"Sample Chroma",category:"Knife",rarity:"Chroma",value:410,price:"",change:"down",changed:"2026-12-10",image:"",description:"Example entry. Replace with the correct weapon details and value."},
- {id:6,name:"Sample Pet",category:"Pet",rarity:"Godly",value:125,price:"",change:"up",changed:"2026-12-13",image:"",description:"Example entry. Replace with the correct pet details and value."},
- {id:7,name:"Sample Unique",category:"Knife",rarity:"Unique",value:500,price:"",change:"same",changed:"2026-12-08",image:"",description:"Example entry. Replace with the correct weapon details and value."},
- {id:8,name:"Sample Unique",category:"Knife",rarity:"Unique",value:1,price:"",change:"same",changed:"2026-12-07",image:"",description:"Example entry. Replace with the correct weapon details and value."}
-];
+ {id:1,name:"Golden",category:"gun",rarity:"Vintage",value:4,price:"0.06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Golden.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:2,name:"Splitter",category:"Knife",rarity:"Vintage",value:3,price:"0.06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Splitter.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:3,name:"Cowboy",category:"Gun",rarity:"Vintage",value:4,price:"",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Cowboy.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:4,name:"Phaser",category:"Gun",rarity:"Vintage",value:5,price:"0.06",change:"same",changed:"2026-12-14",image:"",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:5,name:"Shadow",category:"Knife",rarity:"Vintage",value:6,price:"0.06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Shadow.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:6,name:"Prince",category:"Knife",rarity:"Vintage",value:6,price:"0.06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Prince.webp",description:"Example entry. Replace with the correct pet details and value."},
+ {id:7,name:"America",category:"Gun",rarity:"Vintage",value:7,price:"0,06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/America.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:8,name:"Laser",category:"Gun",rarity:"Vintage",value:8,price:"0.1",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Laser.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:9,name:"Ghost",category:"Knife",rarity:"Vintage",value:8,price:"0.1",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Ghost.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ {id:10,name:"Blood",category:"Knife",rarity:"Vintage",value:8,price:"0.06",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Blood.webp",description:"Example entry. Replace with the correct weapon details and value."},
+ 
 const $=id=>document.getElementById(id);
 const fmt=n=>Number(n).toLocaleString();
 const unique=key=>[...new Set(weapons.map(w=>w[key]).filter(Boolean))].sort();
