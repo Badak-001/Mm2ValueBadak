@@ -117,7 +117,7 @@ const weapons = [
  {id:8,name:"Laser",category:"Gun",rarity:"Vintage",value:8,price:"1000",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Laser.webp",description:"Example entry. Replace with the correct weapon details and value."},
  {id:9,name:"Ghost",category:"Knife",rarity:"Vintage",value:8,price:"1000",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Ghost.webp",description:"Example entry. Replace with the correct weapon details and value."},
  {id:10,name:"Blood",category:"Knife",rarity:"Vintage",value:8,price:"600",change:"same",changed:"2026-12-14",image:"https://supremevalues.com/media/mm2vintages/Blood.webp",description:"Example entry. Replace with the correct weapon details and value."},
- ],
+ ];
 const $=id=>document.getElementById(id);
 const fmt=n=>Number(n).toLocaleString();
 const unique=key=>[...new Set(weapons.map(w=>w[key]).filter(Boolean))].sort();
